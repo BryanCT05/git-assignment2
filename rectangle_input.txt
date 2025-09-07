@@ -1,0 +1,6 @@
+BEGIN
+INPUT length
+INPUT width
+CALCULATE area = length * width
+DISPLAY area
+END
